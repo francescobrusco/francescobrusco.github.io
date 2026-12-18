@@ -45,6 +45,8 @@ TESI = dict(titolo='La produzione discografica in Italia come pratica sociale. M
             resto='tesi di dottorato, Dipartimento di Musicologia e Beni Culturali, Università di Pavia, a.a. 2024-2025.')
 
 ARTICOLI = [
+ dict(titolo='«La traccia aperta di una ferita». La memoria dei fatti di Genova in 108 canzoni (2001-2024)',
+      resto='«Studi Culturali» (XXIII/3), il Mulino, dicembre 2026.'),
  dict(titolo='Per un’analisi di rete della produzione discografica italiana (1965-1999)', url='https://doi.org/10.13132/1826-9001/24.2441',
       resto='«Philomusica On-Line» (24/2), University of Pavia Press, 2025, pp. 81-110, ISSN elettronico 1826-9001.',
       links=[('DOI', 'https://doi.org/10.13132/1826-9001/24.2441'), ('Pavia University Press', 'http://riviste.paviauniversitypress.it/index.php/phi/article/view/2441')]),
